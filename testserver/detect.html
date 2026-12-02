@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidora detection test</title>
+<meta property="og:video" content="http://10.0.2.2:8099/sample.mp4">
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; background: #f7f6fb; }
+  h1 { font-size: 20px; }
+  .main { width: 100%; border-radius: 12px; background: #000; }
+  .ad { width: 140px; height: 90px; }
+  .grid { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .thumb { width: 120px; height: 70px; background: #222; color: #fff; font-size: 11px;
+           display: flex; align-items: center; justify-content: center; border-radius: 8px; }
+</style>
+</head>
+<body>
+  <h1>Video page (main player + ads)</h1>
+  <video class="main" controls autoplay src="sample.mp4"></video>
+
+  <p>Ad (tiny, muted autoplay — must be ignored):</p>
+  <video class="ad" autoplay muted loop src="sample.mp4?slot=ad-banner"></video>
+
+  <p>Recommended thumbnails (links only — must be ignored):</p>
+  <div class="grid">
+    <a href="sample.mp4?rec=1"><div class="thumb">Rec 1</div></a>
+    <a href="sample.mp4?rec=2"><div class="thumb">Rec 2</div></a>
+    <a href="sample.mp4?rec=3"><div class="thumb">Rec 3</div></a>
+    <a href="sample.mp4?rec=4"><div class="thumb">Rec 4</div></a>
+  </div>
+</body>
+</html>
