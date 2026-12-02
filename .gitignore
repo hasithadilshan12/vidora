@@ -1,0 +1,17 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+*.iml
+.idea/
+*.log
+
+# Signing secrets
+keystore.properties
+*.jks
+*.keystore
+
+# Old builds (only the latest APK is committed)
+Vidora-1.1.1.apk
