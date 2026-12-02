@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Vidora contains a full web browser, so plain HTTP pages must keep working.
+    HTTPS traffic is still verified against the system certificate store only:
+    no user certificates and no debug overrides are trusted.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

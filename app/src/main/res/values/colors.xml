@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#6C4CF1</color>
+    <color name="brand_primary_dark">#4B2FD1</color>
+    <color name="brand_secondary">#00A99D</color>
+    <color name="brand_accent">#FF5C7C</color>
+
+    <color name="palette_primary">#6C4CF1</color>
+    <color name="palette_on_primary">#FFFFFF</color>
+    <color name="palette_primary_container">#E8E1FF</color>
+    <color name="palette_on_primary_container">#210B63</color>
+
+    <color name="palette_secondary">#00998E</color>
+    <color name="palette_on_secondary">#FFFFFF</color>
+    <color name="palette_secondary_container">#B8F2EC</color>
+    <color name="palette_on_secondary_container">#00201D</color>
+
+    <color name="palette_tertiary">#B3325B</color>
+    <color name="palette_on_tertiary">#FFFFFF</color>
+    <color name="palette_tertiary_container">#FFD9E0</color>
+    <color name="palette_on_tertiary_container">#400017</color>
+
+    <color name="palette_background">#F7F6FB</color>
+    <color name="palette_on_background">#1B1A21</color>
+    <color name="palette_surface">#FFFFFF</color>
+    <color name="palette_on_surface">#1B1A21</color>
+    <color name="palette_surface_variant">#ECE8F6</color>
+    <color name="palette_on_surface_variant">#5F5B70</color>
+    <color name="palette_outline">#8B8799</color>
+    <color name="palette_outline_variant">#D9D4E6</color>
+    <color name="palette_error">#BA1A1A</color>
+    <color name="palette_on_error">#FFFFFF</color>
+
+    <color name="surface_card">#FFFFFF</color>
+    <color name="nav_bar">#FFFFFF</color>
+    <color name="scrim">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="black_60">#99000000</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="progress_track">#33FFFFFF</color>
+</resources>

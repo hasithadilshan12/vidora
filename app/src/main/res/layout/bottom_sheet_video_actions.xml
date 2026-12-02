@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="16dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_drag_handle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="24dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="8dp">
+
+        <FrameLayout
+            android:layout_width="92dp"
+            android:layout_height="56dp">
+
+            <ImageView
+                android:id="@+id/img_thumb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_thumb_placeholder"
+                android:contentDescription="@null"
+                android:scaleType="centerCrop" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txt_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="2"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/txt_meta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/row_play"
+        style="@style/Widget.Vidora.SheetRow"
+        android:drawableStart="@drawable/ic_play"
+        android:text="@string/action_play" />
+
+    <TextView
+        android:id="@+id/row_favorite"
+        style="@style/Widget.Vidora.SheetRow"
+        android:drawableStart="@drawable/ic_favorite_border"
+        android:text="Favorite" />
+
+    <TextView
+        android:id="@+id/row_share"
+        style="@style/Widget.Vidora.SheetRow"
+        android:drawableStart="@drawable/ic_share"
+        android:text="@string/action_share" />
+
+    <TextView
+        android:id="@+id/row_info"
+        style="@style/Widget.Vidora.SheetRow"
+        android:drawableStart="@drawable/ic_info"
+        android:text="File details" />
+
+    <TextView
+        android:id="@+id/row_delete"
+        style="@style/Widget.Vidora.SheetRow"
+        android:drawableStart="@drawable/ic_delete"
+        android:textColor="?attr/colorError"
+        android:text="@string/action_delete" />
+</LinearLayout>

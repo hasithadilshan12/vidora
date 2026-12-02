@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Vidora" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/palette_primary</item>
+        <item name="colorOnPrimary">@color/palette_on_primary</item>
+        <item name="colorPrimaryContainer">@color/palette_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/palette_on_primary_container</item>
+        <item name="colorSecondary">@color/palette_secondary</item>
+        <item name="colorOnSecondary">@color/palette_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/palette_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/palette_on_secondary_container</item>
+        <item name="colorTertiary">@color/palette_tertiary</item>
+        <item name="colorOnTertiary">@color/palette_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/palette_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/palette_on_tertiary_container</item>
+        <item name="android:colorBackground">@color/palette_background</item>
+        <item name="colorOnBackground">@color/palette_on_background</item>
+        <item name="colorSurface">@color/palette_surface</item>
+        <item name="colorOnSurface">@color/palette_on_surface</item>
+        <item name="colorSurfaceVariant">@color/palette_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/palette_on_surface_variant</item>
+        <item name="colorOutline">@color/palette_outline</item>
+        <item name="colorOutlineVariant">@color/palette_outline_variant</item>
+        <item name="colorError">@color/palette_error</item>
+        <item name="colorOnError">@color/palette_on_error</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/nav_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Vidora.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Vidora.BottomSheet</item>
+        <item name="materialCardViewStyle">@style/Widget.Vidora.Card</item>
+    </style>
+
+    <style name="Theme.Vidora.Splash" parent="Theme.Vidora">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

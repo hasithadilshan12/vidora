@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft shadow, then a clean gradient disc for the music transport button. -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#1F6C4CF1" />
+        </shape>
+    </item>
+    <item
+        android:bottom="3dp"
+        android:left="3dp"
+        android:right="3dp"
+        android:top="3dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="315"
+                android:endColor="#5B3DE0"
+                android:startColor="#9D7BFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>
